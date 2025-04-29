@@ -98,18 +98,22 @@ import 순서 | Java 표준 → 외부 라이브러리 → 프로젝트 내부 �
 ### 4. 예시
 
 #### 4-1. 커밋 메시지 형식
-<pre><code>type: 제목 (#이슈번호)
+<pre><code>type: 제목
 </code></pre>
 
-#### 4-2. 예시
-<pre><code>feat: Add signal matching feature (#45)
+#### 4-2. 커밋 메세지 예시
+<pre><code>feat: Add signal matching feature
 
 기능에 대한 간단한 설명 추가
-
 </code></pre>
 
-#### 4-3. 추가 규칙
-- PR 제목은 커밋 메시지 제목과 **동일한 형식**을 유지합니다.
+#### 4-3. PR 메세지 템플릿 제목 규칙
+<pre><code>[#이슈번호] type: 제목</code></pre>
+
+#### 4-4. PR 메세지 예시
+<pre><code>[#45] Feat: Add signal matching feature</code></pre>
+
+#### 4-4. 추가 규칙
 - 한 번의 PR은 **하나의 목적**만 가져야 합니다.
 - 모든 코드는 **코드 리뷰를 거친 후 병합**합니다.
 
